@@ -1,0 +1,1 @@
+[Homework #1 - Best Practices](https://docs.google.com/document/d/1x-OWzJZngxPJJ4nNAh11yZ83pkjO152skNs7D4GU79Y/edit?usp=sharing)
