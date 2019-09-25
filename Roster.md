@@ -1,3 +1,5 @@
+[Roster in Google Doc Spreadsheet](https://docs.google.com/spreadsheets/d/1kGIT0ihFiYtNAgJc0_SUughAhN5pwRzhQ6KzTQ9q10Q/edit?usp=sharing)
+
 *President - Matt Miller, mmill224@kent.edu
 
 *Project Manager - Matthew Jordan, bjacob12@kent.edu
