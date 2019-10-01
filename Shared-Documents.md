@@ -7,7 +7,7 @@
 
 ### Meeting Minutes
 
-
+[Meeting Minutes Page](https://github.com/mustachematt/JamNotJelly-Note-Taker/wiki/Meeting-Minutes)
 
 ### Scrum resources
 
