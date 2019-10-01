@@ -12,3 +12,7 @@
 ### Scrum resources
 
 [The Scrum Guide](https://www.scrumguides.org/docs/scrumguide/v2017/2017-Scrum-Guide-US.pdf#zoom=100)
+
+### Burn Down Charts
+
+[Sprint 1](https://docs.google.com/spreadsheets/d/1L7RqyvVi9ZTl5JOFUPKBUHPHY6LvN3uFD6kVVNpeq2U/edit?usp=sharing)
