@@ -112,3 +112,19 @@ Fri any
 Sat any
 
 Sun any
+
+### Morgan B
+
+Mon before 5:00 pm and after 8:00 pm
+
+Tue after 5:00 pm
+
+Wed from 4:00 pm-5:00 pm and after 8:00 pm
+
+Thu after 5:00 pm
+
+Fri N/A
+
+Sat N/A
+
+Sun N/A
