@@ -1,4 +1,12 @@
-Welcome to the JamNotJelly-Note-Taker wiki!
+# Home
+
+## Welcome to the JamNotJelly-Note-Taker wiki!
+
+### Link to Homepage of the Website
+
+[Home](http://mustachematt.pythonanywhere.com/)
+
+### Other Wiki Pages
 
 [Current Roster and Roles](https://github.com/mustachematt/JamNotJelly-Note-Taker/wiki/Roster)
 
