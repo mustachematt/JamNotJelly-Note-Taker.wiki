@@ -15,4 +15,6 @@
 
 ### Burn Down Charts
 
-[Sprint 1](https://docs.google.com/spreadsheets/d/1L7RqyvVi9ZTl5JOFUPKBUHPHY6LvN3uFD6kVVNpeq2U/edit?usp=sharing)
+[Project Burndown](https://docs.google.com/spreadsheets/d/1y9rCGVqSNIbNYRDs93FB-eFTnC7UqjttdJkvos2EWqo/edit?usp=sharing)
+
+[Sprint 1](https://docs.google.com/spreadsheets/d/1y9rCGVqSNIbNYRDs93FB-eFTnC7UqjttdJkvos2EWqo/edit?usp=sharing)
