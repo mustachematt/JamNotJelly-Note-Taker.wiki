@@ -8,3 +8,6 @@
 
 ### github
 [Connecting to github with ssh](https://help.github.com/en/articles/connecting-to-github-with-ssh)
+
+### Setting Up the Environment
+[Setting Up Environment](https://docs.google.com/presentation/d/1xdUgjFmCKzG1k_ua06HttZSy1nBYXIzwANHQxxnBrJY/edit#slide=id.p3)
