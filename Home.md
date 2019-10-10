@@ -1,6 +1,6 @@
 # Home
 
-## Welcome to the JamNotJelly-Note-Taker wiki!
+## Welcome to the JamNotJelly-To-Do-List wiki!
 
 ### Link to Homepage of the Website
 
