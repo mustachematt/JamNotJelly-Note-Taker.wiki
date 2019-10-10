@@ -5,6 +5,8 @@
 
 [Other Note-Taking Services](https://docs.google.com/document/d/1rc8Y88tVDk9Vgu1eD2MwHlrrE7m2QU2ju9UA998BjbQ/edit?usp=sharing)
 
+[Brainstorm for features/capabilities](https://docs.google.com/document/d/14wfBdKlK7UqYdZRQL4GBK-RqSga1Q7Ef8iEgeWbaqSI/edit?usp=sharing)
+
 ### Meeting Minutes
 
 [Meeting Minutes Page](https://github.com/mustachematt/JamNotJelly-Note-Taker/wiki/Meeting-Minutes)
