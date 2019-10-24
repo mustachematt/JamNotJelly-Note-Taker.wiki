@@ -4,7 +4,7 @@
 
 *President - Matt Miller, mmill224@kent.edu
 
-*Project Manager - Matthew Jordan, bjacob12@kent.edu
+*Project Manager - Matthew Jordan, mjorda23@kent.edu
 
 *Market Analyst - Sai Cameron, ssarowar@kent.edu
 
