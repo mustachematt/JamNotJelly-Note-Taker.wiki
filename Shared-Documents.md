@@ -28,3 +28,5 @@
 [Sprint 4](https://docs.google.com/spreadsheets/d/1y9rCGVqSNIbNYRDs93FB-eFTnC7UqjttdJkvos2EWqo/edit#gid=1379838613)
 
 [Sprint 5](https://docs.google.com/spreadsheets/d/1y9rCGVqSNIbNYRDs93FB-eFTnC7UqjttdJkvos2EWqo/edit#gid=208527123)
+
+[Sprint 6](https://docs.google.com/spreadsheets/d/1y9rCGVqSNIbNYRDs93FB-eFTnC7UqjttdJkvos2EWqo/edit#gid=1405581594)
