@@ -30,3 +30,5 @@
 [Sprint 5](https://docs.google.com/spreadsheets/d/1y9rCGVqSNIbNYRDs93FB-eFTnC7UqjttdJkvos2EWqo/edit#gid=208527123)
 
 [Sprint 6](https://docs.google.com/spreadsheets/d/1y9rCGVqSNIbNYRDs93FB-eFTnC7UqjttdJkvos2EWqo/edit#gid=1405581594)
+
+[Sprint 7](https://docs.google.com/spreadsheets/d/1y9rCGVqSNIbNYRDs93FB-eFTnC7UqjttdJkvos2EWqo/edit#gid=1935737944)
