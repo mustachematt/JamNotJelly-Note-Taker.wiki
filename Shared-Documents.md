@@ -32,3 +32,5 @@
 [Sprint 6](https://docs.google.com/spreadsheets/d/1y9rCGVqSNIbNYRDs93FB-eFTnC7UqjttdJkvos2EWqo/edit#gid=1405581594)
 
 [Sprint 7](https://docs.google.com/spreadsheets/d/1y9rCGVqSNIbNYRDs93FB-eFTnC7UqjttdJkvos2EWqo/edit#gid=1935737944)
+
+[Sprint 8](https://docs.google.com/spreadsheets/d/1y9rCGVqSNIbNYRDs93FB-eFTnC7UqjttdJkvos2EWqo/edit#gid=1541841141)
