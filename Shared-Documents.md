@@ -15,6 +15,10 @@
 
 [The Scrum Guide](https://www.scrumguides.org/docs/scrumguide/v2017/2017-Scrum-Guide-US.pdf#zoom=100)
 
+### Archimate Diagram of System Architecture
+
+[Archimate Diagram](https://drive.google.com/file/d/12YE8L0kKISKp9RnIAG02sMT0A4CZLMuP/view?usp=sharing)
+
 ### Burn Down Charts
 
 [Project Burndown](https://docs.google.com/spreadsheets/d/1y9rCGVqSNIbNYRDs93FB-eFTnC7UqjttdJkvos2EWqo/edit?usp=sharing)
